@@ -69,7 +69,7 @@
   // Month scrubber. Each dot is a link, so every month has its own address.
   function timeline(D, month, base) {
     return `<nav class="scrub" aria-label="Choose a month">${D.receipts.map((r) => { const s = M.monthStatus(r);
-      return `<a class="dot s-${s}" href="${base}&amp;m=${r.month}#fund-body" data-soft="fund-body"${r.month === month ? ' aria-current="true"' : ''} aria-label="${monthLabel(r.month)}: ${STATUS[s].label}"><span class="dot-pt"></span><span class="dot-m">${mon3(r.month)}</span></a>`; }).join('')}</nav>
+      return `<a class="dot s-${s}" href="${base}&amp;m=${r.month}#fund-body" data-soft="fund-body"${r.month === month ? ' aria-current="true"' : ''} aria-label="${mon3(r.month)} ${r.month.slice(0, 4)}: ${STATUS[s].label}"><span class="dot-pt"></span><span class="dot-m">${mon3(r.month)}</span></a>`; }).join('')}</nav>
       <p class="scrub-key" aria-hidden="true"><span><i class="k on"></i>On rule</span><span><i class="k near"></i>Near edge</span><span><i class="k explained"></i>Off rule, explained</span></p>`;
   }
 
@@ -233,7 +233,7 @@
   }
   // The eight Process Score components, each one opens to show how its points were counted.
   function scorePanel(ps) {
-    return `<div class="card scorecard" id="score"><div class="sc-h">${ring(ps.total, { big: true, size: 112, none: ps.none })}<div><p class="eyebrow-s">How is this calculated?</p><h4>Process Score: ${ps.none ? 'no process record' : ps.total + ' out of 100'}</h4><p class="muted">The score measures how open a fund is and whether it follows its own rules. It does not measure performance, and it is not a rating. A fund can follow every rule and still lose money.</p></div></div>
+    return `<div class="card scorecard" id="score"><div class="sc-h">${ring(ps.total, { big: true, size: 112, none: ps.none })}<div><p class="eyebrow-s">How is this calculated?</p><h3>Process Score: ${ps.none ? 'no process record' : ps.total + ' out of 100'}</h3><p class="muted">The score measures how open a fund is and whether it follows its own rules. It does not measure performance, and it is not a rating. A fund can follow every rule and still lose money.</p></div></div>
       <ul class="sc-parts">${ps.parts.map((p) => `<li><details><summary><span class="sc-l">${esc(p.label)}</span><span class="sc-b"><i style="width:${p.points / p.max * 100}%"></i></span><b class="tnum">${p.points % 1 ? p.points.toFixed(1) : p.points}<small>/${p.max}</small></b></summary><p class="muted">${esc(p.detail)}</p></details></li>`).join('')}</ul></div>`;
   }
 
