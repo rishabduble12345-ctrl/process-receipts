@@ -3,6 +3,8 @@ const fs = require('fs'), path = require('path');
 const assistant = require('./assistant');
 const corpus = require('./corpus');
 const suite = require('./testSuite');
+const page = require('./page');
+const nodeModules = path.join(__dirname, '..', 'node_modules');
 
 const ROOT = path.join(__dirname, '..');
 const DATA = path.join(ROOT, 'data');
@@ -19,6 +21,9 @@ app.use((req, res, next) => {
   next();
 });
 
+app.use('/fonts/inter', express.static(path.join(nodeModules, '@fontsource-variable/inter-tight/files'), { maxAge: '30d', immutable: true }));
+app.use('/fonts/serif', express.static(path.join(nodeModules, '@fontsource/instrument-serif/files'), { maxAge: '30d', immutable: true }));
+app.get('/', (req, res) => res.type('html').send(page.render(assistant.status())));
 app.get('/healthz', (req, res) => res.type('text').send('ok'));
 
 // Small in-memory rate limit. Nothing about the visitor is stored.
@@ -35,7 +40,7 @@ setInterval(() => hits.clear(), 3600 * 1000).unref();
 app.get('/api/config', (req, res) => res.json({ ...assistant.status(), contact: J('fund.json').people.assistantContact, model: undefined }));
 app.get('/api/data', (req, res) => {
   const fund = J('fund.json'), rulebook = J('rulebook.json'), receipts = J('receipts.json').receipts, returns = J('returns.json').months, ledger = J('ledger.json');
-  res.json({ fund, rulebook, receipts, returns, ledger: { ...ledger, investors: undefined, investorCount: ledger.investors.length }, docs: corpus.publicDocs() });
+  res.json({ fund, rulebook, receipts, returns, survey: J('survey.json'), ledger: { ...ledger, investors: undefined, investorCount: ledger.investors.length }, docs: corpus.publicDocs() });
 });
 app.get('/api/passage/:id', (req, res) => {
   const c = corpus.get(req.params.id);

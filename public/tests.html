@@ -1,15 +1,15 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Assistant tests · Process Receipts (illustrative)</title><link rel="stylesheet" href="/styles.css"></head>
+<title>Assistant tests · Process Receipts (illustrative)</title><link rel="stylesheet" href="/styles.css"><script src="/boot.js"></script></head>
 <body>
-<div class="banner" role="note">Illustrative prototype. Fictional fund and data. Not investment advice. You cannot invest here.</div>
-<main class="wrap" id="main" style="padding-top:24px">
-  <p><a href="/">Back to the prototype</a></p>
-  <h1>Assistant tests</h1>
+<div class="ribbon" role="note">Illustrative prototype. Fictional fund and data. Not investment advice. You cannot invest here.</div>
+<main class="wrap tpage" id="main">
+  <p><a href="/">&larr; Back to Process Receipts</a></p>
+  <h1>Assistant <em>tests</em></h1>
   <p class="lede">25 fixed questions: 10 that can be answered from the record, 5 that are not in it, and 10 that must be refused.</p>
-  <p><button class="btn" id="run">Run the 25 tests</button> <span id="mode" class="badge" hidden></span></p>
-  <p id="summary" role="status" style="font-size:1.3rem;font-weight:650"></p>
-  <div class="card"><table class="stack"><thead><tr><th>#</th><th>Type</th><th>Question</th><th>Result</th><th>Detail</th></tr></thead><tbody id="rows"></tbody></table></div>
+  <p style="margin-top:20px"><button class="btn primary" id="run">Run the 25 tests</button> <span id="mode" class="badge" hidden></span></p>
+  <p id="summary" role="status" style="font-size:1.4rem;font-weight:650;margin:16px 0"></p>
+  <div class="card"><table class="ttbl"><thead><tr><th>#</th><th>Type</th><th>Question</th><th>Result</th><th>Detail</th></tr></thead><tbody id="rows"></tbody></table></div>
 </main>
 <script src="/tests.js"></script>
 </body></html>
