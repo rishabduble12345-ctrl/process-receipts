@@ -5,6 +5,7 @@ const M = require('../shared/metrics');
 const ROOT = path.join(__dirname, '..'), nodeModules = path.join(ROOT, 'node_modules');
 const app = express();
 app.disable('x-powered-by');
+app.use(require('compression')());
 app.set('trust proxy', 1);
 app.use(express.json({ limit: '10kb' }));
 app.use((req, res, next) => {
@@ -89,8 +90,8 @@ app.post('/api/lab/result', limit(20, 10 * 60 * 1000), (req, res) => {
   res.json({ ok: true });
 });
 
-app.use('/shared', express.static(path.join(ROOT, 'shared'), { index: false }));
-app.use(express.static(path.join(ROOT, 'public'), { extensions: [] }));
+app.use('/shared', express.static(path.join(ROOT, 'shared'), { index: false, maxAge: '1h' }));
+app.use(express.static(path.join(ROOT, 'public'), { extensions: [], maxAge: '1h' }));
 app.use((req, res) => res.status(404).type('html').send(pages.notFound()));
 module.exports = app;
 if (require.main === module) {
