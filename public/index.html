@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Process Receipts · Meridian Rules Fund (illustrative)</title>
+<meta name="description" content="Illustrative prototype: a fictional fund shows month by month that it follows its own rules, and an assistant that answers only from that record.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f5c6e'/%3E%3Cpath d='M9 8h14v16l-3.5-2-3.5 2-3.5-2L9 24z' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="banner" role="note">Illustrative prototype. Fictional fund and data. Not investment advice. You cannot invest here.</div>
+<header class="top no-print">
+  <div class="wrap">
+    <p class="brand"><span class="logo" aria-hidden="true"></span><strong>Process Receipts</strong> <span class="muted">Meridian Rules Fund (illustrative)</span></p>
+    <nav aria-label="Main">
+      <div class="tabs" role="tablist" aria-label="Sections" id="tabs"></div>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap" tabindex="-1">
+  <noscript><p class="card">This prototype needs JavaScript to show the record.</p></noscript>
+  <div id="loading" class="card" role="status">Loading the record…</div>
+  <section id="panel-home" role="tabpanel" aria-labelledby="tab-home" hidden></section>
+  <section id="panel-rulebook" role="tabpanel" aria-labelledby="tab-rulebook" hidden></section>
+  <section id="panel-receipt" role="tabpanel" aria-labelledby="tab-receipt" hidden></section>
+  <section id="panel-ledger" role="tabpanel" aria-labelledby="tab-ledger" hidden></section>
+  <section id="panel-fall" role="tabpanel" aria-labelledby="tab-fall" hidden></section>
+  <section id="panel-ask" role="tabpanel" aria-labelledby="tab-ask" hidden></section>
+</main>
+<footer class="foot wrap no-print">
+  <p>Fictional fund. Fictional people. Fictional data. A prototype to show a method, not a product. No sign-in, no payments, no way to invest.</p>
+  <p><a href="/tests">Assistant test page</a></p>
+</footer>
+<dialog id="passage" aria-labelledby="passage-title">
+  <form method="dialog"><h2 id="passage-title"></h2><p id="passage-text"></p><p class="muted small" id="passage-id"></p><button class="btn">Close</button></form>
+</dialog>
+<script src="/shared/ledger.js"></script>
+<script src="/shared/rules.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

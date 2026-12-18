@@ -1,0 +1,49 @@
+{
+  "name": "Meridian Rules Fund (illustrative)",
+  "fictionalNotice": "Fictional fund and data. Not investment advice. You cannot invest here.",
+  "launched": "2025-06-02",
+  "category": "Flexi-cap style (illustrative)",
+  "sizeCrore": 612,
+  "sizeAsOf": "2026-11-30",
+  "benchmark": "Meridian Broad Market Index (fictional)",
+  "fees": {
+    "yearlyFeePct": 1.05,
+    "entryFee": "None",
+    "exitFee": "1% if units are sold within 12 months of buying; none after that"
+  },
+  "people": {
+    "leadManager": "Anika Rao",
+    "coManager": "Dev Malhotra",
+    "complianceHead": "Farida Khan",
+    "operations": "Operations team",
+    "assistantContact": "Meera Iyer, Investor Information Officer"
+  },
+  "managersOwnMoney": {
+    "shareOfLiquidWealthPct": 20,
+    "note": "Each of the two managers holds about 20% of their own liquid wealth in this fund."
+  },
+  "independentChecker": {
+    "name": "Northgate Assurance LLP (fictional)",
+    "date": "2026-10-15",
+    "latestFinding": "All twelve monthly receipts matched the fund's trade and holding records. One timing note: the July trim of the largest stock was completed in the first week of August, as the July receipt says."
+  },
+  "largestFall": {
+    "depthPct": 9.3,
+    "weeks": 4,
+    "peakMonthEnd": "2026-02",
+    "lowMonthEnd": "2026-03",
+    "recoveredMonthEnd": "2026-06"
+  },
+  "stress": {
+    "equityLow": 65,
+    "equityHigh": 95,
+    "r2TriggerFallPct": 8,
+    "basis": "March 2026: the benchmark fell 10.1% and only 31% of tracked stocks stayed above their 200-day average."
+  },
+  "whoShouldNotUse": [
+    "Anyone who needs the money within three years.",
+    "Anyone who could not sit through a fall of 9.3% or more. It has happened once already, and a larger fall is possible.",
+    "Anyone who wants a fixed or promised return. This fund promises only to follow its published rules.",
+    "Anyone who will not read a short monthly receipt."
+  ]
+}
