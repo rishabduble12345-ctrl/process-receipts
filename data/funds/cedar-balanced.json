@@ -1,0 +1,54 @@
+{
+ "id": "cedar-balanced",
+ "name": "Cedar Balanced Advantage",
+ "house": "Cedar",
+ "houseAge": "Mid-age fund house, founded 2014",
+ "category": "Dynamic asset allocation",
+ "launched": "2020-11-02",
+ "monthsSinceLaunch": 73,
+ "benchmark": "Cedar Hybrid Index (fictional)",
+ "sizeCrore": 1450,
+ "sizeAsOf": "2026-11-30",
+ "stars": 4,
+ "risk": "High",
+ "turnoverPct": 75,
+ "fees": {
+  "yearlyFeePct": 0.97,
+  "entryFee": "None",
+  "exitFee": "1% if sold within 12 months"
+ },
+ "minInvestment": "Rs 1,000",
+ "processLevel": "partial",
+ "people": {
+  "leadManager": "Kabir Shah",
+  "coManager": null,
+  "managers": [
+   "Kabir Shah"
+  ],
+  "complianceHead": "Arjun Pillai",
+  "operations": "Operations team",
+  "assistantContact": "Naina Joshi, Investor Services"
+ },
+ "largestFall": {
+  "depthPct": 4.46,
+  "peakMonthEnd": "2026-02",
+  "lowMonthEnd": "2026-03",
+  "recoveredMonthEnd": "2026-05",
+  "peakIndex": 64,
+  "lowIndex": 65
+ },
+ "whoShouldNotUse": [
+  "Anyone who needs the money within three years.",
+  "Anyone who could not sit through a fall of 4.46% or more. It has happened before, and a larger fall is possible.",
+  "Anyone who wants a fixed or promised return. Past returns are not a promise.",
+  "Anyone who will not read a short monthly receipt."
+ ],
+ "stress": {
+  "equityLow": 30,
+  "equityHigh": 70,
+  "beta": 1,
+  "r2TriggerFallPct": 8,
+  "cashTarget": 12,
+  "basis": "In weak markets the rule raises cash toward its target."
+ }
+}

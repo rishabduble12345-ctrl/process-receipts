@@ -1,0 +1,120 @@
+{
+ "asOf": "2026-11-30",
+ "top10": [
+  {
+   "name": "Zephyr Renewables Ltd",
+   "sector": "Banking and finance",
+   "weight": 6.3
+  },
+  {
+   "name": "Harrowgate Telecom Ltd",
+   "sector": "Banking and finance",
+   "weight": 5.64
+  },
+  {
+   "name": "Elmstead Foods Ltd",
+   "sector": "Telecom and media",
+   "weight": 4.81
+  },
+  {
+   "name": "Brightwater Power Ltd",
+   "sector": "Healthcare",
+   "weight": 3.98
+  },
+  {
+   "name": "Thornbury Consumer Ltd",
+   "sector": "Telecom and media",
+   "weight": 3.24
+  },
+  {
+   "name": "Granite Peak Motors Ltd",
+   "sector": "Consumer",
+   "weight": 2.84
+  },
+  {
+   "name": "Ravenscar Mining Ltd",
+   "sector": "Telecom and media",
+   "weight": 2.44
+  },
+  {
+   "name": "Silverbrook Finance Ltd",
+   "sector": "Technology",
+   "weight": 2.16
+  },
+  {
+   "name": "Quillon Textiles Ltd",
+   "sector": "Banking and finance",
+   "weight": 1.83
+  },
+  {
+   "name": "Lindenfield Insurance Ltd",
+   "sector": "Healthcare",
+   "weight": 1.51
+  }
+ ],
+ "sectors": [
+  {
+   "sector": "Banking and finance",
+   "weight": 17.01
+  },
+  {
+   "sector": "Technology",
+   "weight": 16.64
+  },
+  {
+   "sector": "Energy and power",
+   "weight": 14.84
+  },
+  {
+   "sector": "Consumer",
+   "weight": 12.13
+  },
+  {
+   "sector": "Healthcare",
+   "weight": 12.21
+  },
+  {
+   "sector": "Industrials",
+   "weight": 11
+  },
+  {
+   "sector": "Materials",
+   "weight": 8.82
+  },
+  {
+   "sector": "Telecom and media",
+   "weight": 7.35
+  }
+ ],
+ "stockCount": 35,
+ "facts": {
+  "2026-08": {
+   "breadth": 57,
+   "equity": 48,
+   "cash": 6,
+   "maxStock": 5.9,
+   "turnover": 70
+  },
+  "2026-09": {
+   "breadth": 59,
+   "equity": 50,
+   "cash": 5.4,
+   "maxStock": 6,
+   "turnover": 66
+  },
+  "2026-10": {
+   "breadth": 62,
+   "equity": 49,
+   "cash": 3.6,
+   "maxStock": 5.8,
+   "turnover": 72
+  },
+  "2026-11": {
+   "breadth": 64,
+   "equity": 50,
+   "cash": 3.7,
+   "maxStock": 6.3,
+   "turnover": 75
+  }
+ }
+}

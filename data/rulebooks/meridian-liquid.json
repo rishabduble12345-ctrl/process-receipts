@@ -1,0 +1,124 @@
+{
+ "published": "2026-12-01",
+ "publishDelayDays": 30,
+ "rules": [
+  {
+   "id": "R1",
+   "title": "Average maturity",
+   "kind": "band",
+   "fact": "maturity",
+   "unit": " days",
+   "decimals": 0,
+   "scale": [
+    0,
+    90
+   ],
+   "said": "Average maturity between {min} and {max} days.",
+   "did": "Average maturity was {v} days.",
+   "why": "A liquid fund should hold short-dated paper. A short average maturity keeps the value steady and the money easy to get back.",
+   "versions": [
+    {
+     "from": "2025-08-01",
+     "sentence": "Average maturity stays between 20 and 60 days.",
+     "range": "20 to 60 days",
+     "params": {
+      "min": 20,
+      "max": 60,
+      "nearMargin": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "R2",
+   "title": "Single-issuer cap",
+   "kind": "cap",
+   "fact": "topIssuer",
+   "scale": [
+    0,
+    15
+   ],
+   "said": "No single issuer above {max}% of the fund.",
+   "did": "The largest issuer was {v}%.",
+   "why": "One borrower's trouble should not be able to hurt the whole fund.",
+   "versions": [
+    {
+     "from": "2025-08-01",
+     "sentence": "No single issuer above 10% of the fund.",
+     "range": "10% of the fund at most",
+     "params": {
+      "max": 10,
+      "nearMargin": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "id": "R3",
+   "title": "Cash-like holdings",
+   "kind": "min",
+   "fact": "overnight",
+   "scale": [
+    0,
+    40
+   ],
+   "said": "Overnight and treasury-bill holdings of at least {min}%.",
+   "did": "Overnight and treasury-bill holdings were {v}%.",
+   "why": "A cushion of cash-like holdings lets the fund meet withdrawals without selling other paper in a hurry.",
+   "versions": [
+    {
+     "from": "2025-08-01",
+     "sentence": "Overnight and treasury-bill holdings stay at or above 15% of the fund.",
+     "range": "15% of the fund or more",
+     "params": {
+      "min": 15,
+      "nearMargin": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "R4",
+   "title": "Credit quality",
+   "kind": "min",
+   "fact": "topGrade",
+   "scale": [
+    80,
+    100
+   ],
+   "said": "At least {min}% of holdings rated in the top grade.",
+   "did": "{v}% of holdings were rated in the top grade.",
+   "why": "The fund only wants paper that very likely pays back on time.",
+   "versions": [
+    {
+     "from": "2025-08-01",
+     "sentence": "At least 95% of holdings are rated in the top grade.",
+     "range": "95% of holdings or more",
+     "params": {
+      "min": 95,
+      "nearMargin": 1.5
+     }
+    }
+   ]
+  },
+  {
+   "id": "R5",
+   "title": "Public review if the fund trails",
+   "kind": "trailing",
+   "why": "If the fund trails its category average by more than 1.5 points over 12 months, the managers explain their approach in public.",
+   "versions": [
+    {
+     "from": "2025-08-01",
+     "sentence": "The fund publicly reviews its approach if it trails its category average by more than 1.5 points over 12 months.",
+     "range": "Public review if behind by more than 1.5 points over 12 months",
+     "params": {
+      "gapPoints": 1.5,
+      "months": 12,
+      "nearMargin": 0.5
+     }
+    }
+   ]
+  }
+ ],
+ "changeLog": []
+}

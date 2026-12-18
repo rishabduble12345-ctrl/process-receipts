@@ -1,0 +1,45 @@
+{
+ "id": "northwind-mid",
+ "name": "Northwind Mid Cap",
+ "house": "Northwind",
+ "houseAge": "Established fund house, founded 2004",
+ "category": "Mid cap",
+ "launched": "2015-11-02",
+ "monthsSinceLaunch": 133,
+ "benchmark": "Northwind Mid 150 Index (fictional)",
+ "sizeCrore": 6200,
+ "sizeAsOf": "2026-11-30",
+ "stars": 3,
+ "risk": "Very high",
+ "turnoverPct": 310,
+ "fees": {
+  "yearlyFeePct": 0.81,
+  "entryFee": "None",
+  "exitFee": "1% if sold within 12 months"
+ },
+ "minInvestment": "Rs 500",
+ "processLevel": "none",
+ "people": {
+  "leadManager": "Sanjay Verma",
+  "coManager": null,
+  "managers": [
+   "Sanjay Verma"
+  ],
+  "complianceHead": null,
+  "operations": "Operations team",
+  "assistantContact": "Vikram Rao, Investor Services"
+ },
+ "largestFall": {
+  "depthPct": 32.5,
+  "peakMonthEnd": "2019-10",
+  "lowMonthEnd": "2020-04",
+  "recoveredMonthEnd": "2021-10",
+  "peakIndex": 48,
+  "lowIndex": 54
+ },
+ "whoShouldNotUse": [
+  "Anyone who needs the money within three years.",
+  "Anyone who could not sit through a fall of 32.5% or more. It has happened before, and a larger fall is possible.",
+  "Anyone who wants a fixed or promised return. Past returns are not a promise."
+ ]
+}

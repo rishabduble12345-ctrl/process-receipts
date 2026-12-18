@@ -1,0 +1,176 @@
+{
+ "asOf": "2026-11-30",
+ "top10": [
+  {
+   "name": "Northfold Chemicals Ltd",
+   "sector": "Industrials",
+   "weight": 5
+  },
+  {
+   "name": "Pinecrest Hospitals Ltd",
+   "sector": "Banking and finance",
+   "weight": 4.32
+  },
+  {
+   "name": "Yarrow Electronics Ltd",
+   "sector": "Technology",
+   "weight": 3.58
+  },
+  {
+   "name": "Aldermoor Steel Ltd",
+   "sector": "Consumer",
+   "weight": 3.1
+  },
+  {
+   "name": "Harrowgate Telecom Ltd",
+   "sector": "Consumer",
+   "weight": 2.7
+  },
+  {
+   "name": "Oakridge Housing Ltd",
+   "sector": "Consumer",
+   "weight": 2.23
+  },
+  {
+   "name": "Brightwater Power Ltd",
+   "sector": "Telecom and media",
+   "weight": 1.92
+  },
+  {
+   "name": "Calloway Foods Ltd",
+   "sector": "Technology",
+   "weight": 1.56
+  },
+  {
+   "name": "Thornbury Consumer Ltd",
+   "sector": "Consumer",
+   "weight": 1.25
+  },
+  {
+   "name": "Valemont Utilities Ltd",
+   "sector": "Materials",
+   "weight": 1.1
+  }
+ ],
+ "sectors": [
+  {
+   "sector": "Banking and finance",
+   "weight": 16.14
+  },
+  {
+   "sector": "Technology",
+   "weight": 16.97
+  },
+  {
+   "sector": "Energy and power",
+   "weight": 15.41
+  },
+  {
+   "sector": "Consumer",
+   "weight": 14.03
+  },
+  {
+   "sector": "Healthcare",
+   "weight": 11.02
+  },
+  {
+   "sector": "Industrials",
+   "weight": 9.97
+  },
+  {
+   "sector": "Materials",
+   "weight": 9.06
+  },
+  {
+   "sector": "Telecom and media",
+   "weight": 7.4
+  }
+ ],
+ "stockCount": 35,
+ "facts": {
+  "2025-12": {
+   "breadth": 58,
+   "equity": 52,
+   "cash": 8.2,
+   "maxStock": 4.9,
+   "turnover": 96
+  },
+  "2026-01": {
+   "breadth": 63,
+   "equity": 54,
+   "cash": 4.6,
+   "maxStock": 5,
+   "turnover": 101
+  },
+  "2026-02": {
+   "breadth": 66,
+   "equity": 55,
+   "cash": 4.4,
+   "maxStock": 5.1,
+   "turnover": 104
+  },
+  "2026-03": {
+   "breadth": 31,
+   "equity": 47,
+   "cash": 12.4,
+   "maxStock": 5.2,
+   "turnover": 130
+  },
+  "2026-04": {
+   "breadth": 37,
+   "equity": 45,
+   "cash": 14.4,
+   "maxStock": 5,
+   "turnover": 138
+  },
+  "2026-05": {
+   "breadth": 44,
+   "equity": 48,
+   "cash": 8.6,
+   "maxStock": 4.8,
+   "turnover": 120
+  },
+  "2026-06": {
+   "breadth": 55,
+   "equity": 50,
+   "cash": 8.1,
+   "maxStock": 4.9,
+   "turnover": 110
+  },
+  "2026-07": {
+   "breadth": 61,
+   "equity": 52,
+   "cash": 4.3,
+   "maxStock": 5.6,
+   "turnover": 98
+  },
+  "2026-08": {
+   "breadth": 57,
+   "equity": 51,
+   "cash": 8.3,
+   "maxStock": 5,
+   "turnover": 92
+  },
+  "2026-09": {
+   "breadth": 59,
+   "equity": 53,
+   "cash": 8,
+   "maxStock": 4.9,
+   "turnover": 97
+  },
+  "2026-10": {
+   "breadth": 62,
+   "equity": 54,
+   "cash": 4.2,
+   "maxStock": 5.1,
+   "turnover": 103
+  },
+  "2026-11": {
+   "breadth": 64,
+   "equity": 55,
+   "cash": 4.1,
+   "maxStock": 5,
+   "turnover": 108
+  }
+ }
+}

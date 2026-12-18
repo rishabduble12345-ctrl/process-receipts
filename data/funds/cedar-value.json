@@ -1,0 +1,46 @@
+{
+ "id": "cedar-value",
+ "name": "Cedar Value Fund",
+ "house": "Cedar",
+ "houseAge": "Mid-age fund house, founded 2014",
+ "category": "Value",
+ "launched": "2017-11-01",
+ "monthsSinceLaunch": 109,
+ "benchmark": "Cedar Value Index (fictional)",
+ "sizeCrore": 3300,
+ "sizeAsOf": "2026-11-30",
+ "stars": 3,
+ "risk": "Very high",
+ "turnoverPct": 47,
+ "fees": {
+  "yearlyFeePct": 0.88,
+  "entryFee": "None",
+  "exitFee": "1% if sold within 12 months"
+ },
+ "minInvestment": "Rs 1,000",
+ "processLevel": "none",
+ "people": {
+  "leadManager": "Tara Nair",
+  "coManager": "Kabir Shah",
+  "managers": [
+   "Tara Nair",
+   "Kabir Shah"
+  ],
+  "complianceHead": null,
+  "operations": "Operations team",
+  "assistantContact": "Naina Joshi, Investor Services"
+ },
+ "largestFall": {
+  "depthPct": 24.78,
+  "peakMonthEnd": "2019-10",
+  "lowMonthEnd": "2020-04",
+  "recoveredMonthEnd": "2021-09",
+  "peakIndex": 24,
+  "lowIndex": 30
+ },
+ "whoShouldNotUse": [
+  "Anyone who needs the money within three years.",
+  "Anyone who could not sit through a fall of 24.78% or more. It has happened before, and a larger fall is possible.",
+  "Anyone who wants a fixed or promised return. Past returns are not a promise."
+ ]
+}

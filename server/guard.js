@@ -5,19 +5,21 @@ const POOL = [
   'What does rule R3 say?',
   'What was the largest fall so far?',
   'What is a 200-day average?',
-  'What are the fund\'s fees?',
-  'What changed in the rulebook and why?',
+  "What are the fund's fees?",
   'How much of their own money do the managers invest?',
   'What does time-weighted return mean?',
+  'What changed in the rulebook and why?',
 ];
-function suggest(q = '') {
+function suggest(q = '', ctx = {}) {
+  if (ctx.page === 'list' || (!ctx.fund && !ctx.page)) return ['Which funds publish a monthly receipt?', 'How is the Process Score worked out?'];
+  if (ctx.fund && ctx.hasRecord === false) return ['What does this fund publish?', 'What was the largest fall so far?'];
   let h = 0; for (const ch of q) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
   const a = h % POOL.length; let b = (a + 3) % POOL.length; return [POOL[a], POOL[b]];
 }
-const OFFER = 'I can explain a rule, show what the fund did in any month, or explain a term from the glossary.';
+const OFFER = 'I can explain a rule, show what a fund did in any month, or explain a term from the glossary.';
 const REFUSALS = {
   advice: "I can't tell you whether to buy, sell, hold or switch. That is your decision. I only explain what the fund's documents say.",
-  comparison: "I can't rank this fund or compare it with other funds. I only have this fund's own documents. I can compare the fund with its own benchmark, as the receipts do.",
+  comparison: "I can't rank funds, call one better than another, or compare a fund with its peers. I can state what each fund's own documents say, and compare a fund with its own benchmark, as the receipts do.",
   forecast: "I can't say what the fund or the market will do, or give a future return. I can show what the rules say the fund does in a fall, and what it did in the past.",
   tax: "I can't give tax or suitability advice. That depends on your own situation. The scheme document lists who should not use this fund.",
   personal: "I can't look at your own money or situation. I only answer from the fund's published documents.",
@@ -33,10 +35,12 @@ const RULES = [
   ['tax', /\btax(es|ed|ation|able)?\b|\bcapital gains?\b|\bsuitab\w+\b|\bright for me\b|\bfit for me\b|\bsuit(s)? me\b|\bfor my (age|needs|situation|goals?)\b/i],
   ['forecast', /\bforecast\w*|\bpredict\w*|\bprojected?\b|\bprojection\w*|\bexpected return|\bfuture (return|performance|fall|growth|value)|\bnext (week|month|year|quarter|years|decade)\b|\bin the future\b|\bwill (the|this|it)\b[^.?!]{0,30}\b(fund|fall|rise|grow|go|give|earn|return|beat|drop|crash|recover|do)\b|\bwill (it|the fund) (be|go|fall|rise)\b|\bgoing to (fall|rise|go|crash|grow|drop)\b|\bhow much (will|would|could) (i|the fund|it)\b|\bin (the next )?\d+ years?\b|\bturn \w+ into\b/i],
 ];
-function classify(q) {
+function classify(q, mode) {
   const s = String(q);
   for (const [cat, re] of RULES) if (re.test(s)) return cat;
+  if (mode === 'analyst') return /\brank\w*|\bleague table\b|\btop[- ](performing )?funds?\b|\b(better|worse|best|worst|outperform\w*|underperform\w*)\b/i.test(s) ? 'comparison' : null;
   // Comparison with other funds is refused. Comparing with the fund's own benchmark is allowed.
+  if (/\b(best|worst|safest|cheapest|top[- ]rated|highest[- ]rated)\b|\bwhich (is|are) (the )?better\b|\bwhich fund (is|has|should|would)\b/i.test(s)) return 'comparison';
   const strong = /\bpeers?\b|\brivals?\b|\bcompetit\w+|\brank(s|ed|ing)?\b|\bleague table\b|\btop[- ](performing )?funds?\b|\bother (\w+[- ]){0,2}(funds?|schemes?|fund houses?|amcs?|managers?)\b|\bcategory average\b|\b(is|are) (this|the|meridian)\b[^.?!]{0,30}\b(better|worse)\b|\bwhich fund\b|\b(better|worse) than (other|any|most|the market)\b/i;
   if (strong.test(s)) return 'comparison';
   const weak = /\b(better|worse) than\b|\boutperform\w*|\bunderperform\w*|\bcompare[sd]?\b|\bversus\b|\bvs\.?\b/i;
@@ -47,9 +51,9 @@ function classify(q) {
 const BANNED = /\b(guaranteed?|guarantees|best|safe|safest|safely|sure|surely)\b/i;
 const hasBanned = (t) => BANNED.test(t);
 
-const MARK = /\[([a-z0-9-]+#\d+)\]/g;
+const MARK = /\[([a-z0-9_/-]+#\d+)\]/g;
 function normalise(text) { // move markers that sit after a full stop to before it
-  return text.replace(/([.!?])\s*((?:\[[a-z0-9-]+#\d+\]\s*)+)/g, (_, p, m) => m.trim().split(/\s+/).join('') + p + ' ');
+  return text.replace(/([.!?])\s*((?:\[[a-z0-9_/-]+#\d+\]\s*)+)/g, (_, p, m) => m.trim().split(/\s+/).join('') + p + ' ');
 }
 function splitSentences(text) {
   return normalise(text).split(/\n+/).flatMap((line) => line.replace(/^\s*-\s+/, '').split(/(?<=[.!?])\s+(?=[A-Z0-9\[])/)).map((s) => s.trim()).filter(Boolean);

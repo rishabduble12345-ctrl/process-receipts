@@ -1,0 +1,91 @@
+{
+ "asOf": "2026-11-30",
+ "top10": [
+  {
+   "name": "Kestrel Logistics Ltd",
+   "sector": "Energy and power",
+   "weight": 6.4
+  },
+  {
+   "name": "Northfold Chemicals Ltd",
+   "sector": "Materials",
+   "weight": 5.7
+  },
+  {
+   "name": "Oakridge Housing Ltd",
+   "sector": "Banking and finance",
+   "weight": 4.75
+  },
+  {
+   "name": "Aldermoor Steel Ltd",
+   "sector": "Consumer",
+   "weight": 3.97
+  },
+  {
+   "name": "Marlowe Energy Ltd",
+   "sector": "Banking and finance",
+   "weight": 3.49
+  },
+  {
+   "name": "Dunmere Pharma Ltd",
+   "sector": "Banking and finance",
+   "weight": 2.96
+  },
+  {
+   "name": "Ashgrove Fertilisers Ltd",
+   "sector": "Telecom and media",
+   "weight": 2.63
+  },
+  {
+   "name": "Harrowgate Telecom Ltd",
+   "sector": "Materials",
+   "weight": 2.15
+  },
+  {
+   "name": "Granite Peak Motors Ltd",
+   "sector": "Materials",
+   "weight": 1.83
+  },
+  {
+   "name": "Yarrow Electronics Ltd",
+   "sector": "Banking and finance",
+   "weight": 1.47
+  }
+ ],
+ "sectors": [
+  {
+   "sector": "Banking and finance",
+   "weight": 18.1
+  },
+  {
+   "sector": "Technology",
+   "weight": 16.3
+  },
+  {
+   "sector": "Energy and power",
+   "weight": 15.08
+  },
+  {
+   "sector": "Consumer",
+   "weight": 13.76
+  },
+  {
+   "sector": "Healthcare",
+   "weight": 11.38
+  },
+  {
+   "sector": "Industrials",
+   "weight": 9.51
+  },
+  {
+   "sector": "Materials",
+   "weight": 9.17
+  },
+  {
+   "sector": "Telecom and media",
+   "weight": 6.7
+  }
+ ],
+ "stockCount": 35,
+ "facts": {}
+}

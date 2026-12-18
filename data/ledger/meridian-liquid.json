@@ -1,0 +1,791 @@
+{
+ "note": "Fictional investors. flows[t] is money added (+) or taken out (-) at the start of each of the 12 months, December 2025 to November 2026.",
+ "window": {
+  "from": "2025-12",
+  "to": "2026-11"
+ },
+ "workedExample": {
+  "returnsPct": [
+   20,
+   -10
+  ],
+  "flows": [
+   100,
+   100
+  ],
+  "periodLabel": "Year"
+ },
+ "defaults": {
+  "lumpSum": 100000,
+  "extraAmount": 100000,
+  "extraAtPeriod": 7
+ },
+ "investors": [
+  {
+   "id": "I01",
+   "kind": "Lump sum, then held",
+   "flows": [
+    145000,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "investorReturnPct": 6.8
+  },
+  {
+   "id": "I02",
+   "kind": "Lump sum, then held",
+   "flows": [
+    55000,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "investorReturnPct": 6.8
+  },
+  {
+   "id": "I03",
+   "kind": "Lump sum, then held",
+   "flows": [
+    115000,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "investorReturnPct": 6.8
+  },
+  {
+   "id": "I04",
+   "kind": "Lump sum, then held",
+   "flows": [
+    50000,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "investorReturnPct": 6.8
+  },
+  {
+   "id": "I05",
+   "kind": "Lump sum, then held",
+   "flows": [
+    35000,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "investorReturnPct": 6.8
+  },
+  {
+   "id": "I06",
+   "kind": "Lump sum, then held",
+   "flows": [
+    160000,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "investorReturnPct": 6.8
+  },
+  {
+   "id": "I07",
+   "kind": "Lump sum, then held",
+   "flows": [
+    70000,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "investorReturnPct": 6.8
+  },
+  {
+   "id": "I08",
+   "kind": "Lump sum, then held",
+   "flows": [
+    120000,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "investorReturnPct": 6.8
+  },
+  {
+   "id": "I09",
+   "kind": "Lump sum, then held",
+   "flows": [
+    65000,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "investorReturnPct": 6.8
+  },
+  {
+   "id": "I10",
+   "kind": "Lump sum, then held",
+   "flows": [
+    145000,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "investorReturnPct": 6.8
+  },
+  {
+   "id": "I11",
+   "kind": "Lump sum, then held",
+   "flows": [
+    165000,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "investorReturnPct": 6.8
+  },
+  {
+   "id": "I12",
+   "kind": "Lump sum, then held",
+   "flows": [
+    75000,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "investorReturnPct": 6.8
+  },
+  {
+   "id": "I13",
+   "kind": "Lump sum, then held",
+   "flows": [
+    60000,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "investorReturnPct": 6.8
+  },
+  {
+   "id": "I14",
+   "kind": "Lump sum, then held",
+   "flows": [
+    55000,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "investorReturnPct": 6.8
+  },
+  {
+   "id": "I15",
+   "kind": "Monthly savings",
+   "flows": [
+    12500,
+    12500,
+    12500,
+    12500,
+    12500,
+    12500,
+    12500,
+    12500,
+    12500,
+    12500,
+    12500,
+    12500
+   ],
+   "investorReturnPct": 6.79
+  },
+  {
+   "id": "I16",
+   "kind": "Monthly savings",
+   "flows": [
+    12500,
+    12500,
+    12500,
+    12500,
+    12500,
+    12500,
+    12500,
+    12500,
+    12500,
+    12500,
+    12500,
+    12500
+   ],
+   "investorReturnPct": 6.79
+  },
+  {
+   "id": "I17",
+   "kind": "Monthly savings",
+   "flows": [
+    7500,
+    7500,
+    7500,
+    7500,
+    7500,
+    7500,
+    7500,
+    7500,
+    7500,
+    7500,
+    7500,
+    7500
+   ],
+   "investorReturnPct": 6.79
+  },
+  {
+   "id": "I18",
+   "kind": "Monthly savings",
+   "flows": [
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000
+   ],
+   "investorReturnPct": 6.79
+  },
+  {
+   "id": "I19",
+   "kind": "Monthly savings",
+   "flows": [
+    12500,
+    12500,
+    12500,
+    12500,
+    12500,
+    12500,
+    12500,
+    12500,
+    12500,
+    12500,
+    12500,
+    12500
+   ],
+   "investorReturnPct": 6.79
+  },
+  {
+   "id": "I20",
+   "kind": "Monthly savings",
+   "flows": [
+    12500,
+    12500,
+    12500,
+    12500,
+    12500,
+    12500,
+    12500,
+    12500,
+    12500,
+    12500,
+    12500,
+    12500
+   ],
+   "investorReturnPct": 6.79
+  },
+  {
+   "id": "I21",
+   "kind": "Monthly savings",
+   "flows": [
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000
+   ],
+   "investorReturnPct": 6.79
+  },
+  {
+   "id": "I22",
+   "kind": "Monthly savings",
+   "flows": [
+    12500,
+    12500,
+    12500,
+    12500,
+    12500,
+    12500,
+    12500,
+    12500,
+    12500,
+    12500,
+    12500,
+    12500
+   ],
+   "investorReturnPct": 6.79
+  },
+  {
+   "id": "I23",
+   "kind": "Monthly savings",
+   "flows": [
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000
+   ],
+   "investorReturnPct": 6.79
+  },
+  {
+   "id": "I24",
+   "kind": "Monthly savings",
+   "flows": [
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000,
+    10000
+   ],
+   "investorReturnPct": 6.79
+  },
+  {
+   "id": "I25",
+   "kind": "Added after gains, sold after the fall",
+   "flows": [
+    30000,
+    0,
+    50000,
+    0,
+    -57000,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "investorReturnPct": 6.87
+  },
+  {
+   "id": "I26",
+   "kind": "Added after gains, sold after the fall",
+   "flows": [
+    95000,
+    0,
+    80000,
+    0,
+    -125000,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "investorReturnPct": 6.86
+  },
+  {
+   "id": "I27",
+   "kind": "Added after gains, sold after the fall",
+   "flows": [
+    60000,
+    0,
+    110000,
+    0,
+    -121000,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "investorReturnPct": 6.87
+  },
+  {
+   "id": "I28",
+   "kind": "Added after gains, sold after the fall",
+   "flows": [
+    75000,
+    0,
+    50000,
+    0,
+    -89000,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "investorReturnPct": 6.86
+  },
+  {
+   "id": "I29",
+   "kind": "Added after gains, sold after the fall",
+   "flows": [
+    45000,
+    0,
+    130000,
+    0,
+    -124000,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "investorReturnPct": 6.88
+  },
+  {
+   "id": "I30",
+   "kind": "Added after gains, sold after the fall",
+   "flows": [
+    35000,
+    0,
+    150000,
+    0,
+    -131000,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "investorReturnPct": 6.88
+  },
+  {
+   "id": "I31",
+   "kind": "Added after gains, sold after the fall",
+   "flows": [
+    50000,
+    0,
+    60000,
+    0,
+    -78000,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "investorReturnPct": 6.87
+  },
+  {
+   "id": "I32",
+   "kind": "Added after gains, sold after the fall",
+   "flows": [
+    80000,
+    0,
+    70000,
+    0,
+    -107000,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "investorReturnPct": 6.86
+  },
+  {
+   "id": "I33",
+   "kind": "Added after gains, sold after the fall",
+   "flows": [
+    55000,
+    0,
+    120000,
+    0,
+    -124000,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "investorReturnPct": 6.87
+  },
+  {
+   "id": "I34",
+   "kind": "Added after gains, sold after the fall",
+   "flows": [
+    35000,
+    0,
+    130000,
+    0,
+    -117000,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "investorReturnPct": 6.88
+  },
+  {
+   "id": "I35",
+   "kind": "Topped up after the recovery",
+   "flows": [
+    40000,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    90000,
+    0,
+    0,
+    0
+   ],
+   "investorReturnPct": 6.82
+  },
+  {
+   "id": "I36",
+   "kind": "Topped up after the recovery",
+   "flows": [
+    80000,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    60000,
+    0,
+    0,
+    0
+   ],
+   "investorReturnPct": 6.81
+  },
+  {
+   "id": "I37",
+   "kind": "Topped up after the recovery",
+   "flows": [
+    40000,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    50000,
+    0,
+    0,
+    0
+   ],
+   "investorReturnPct": 6.81
+  },
+  {
+   "id": "I38",
+   "kind": "Topped up after the recovery",
+   "flows": [
+    70000,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    70000,
+    0,
+    0,
+    0
+   ],
+   "investorReturnPct": 6.81
+  },
+  {
+   "id": "I39",
+   "kind": "Topped up after the recovery",
+   "flows": [
+    65000,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    40000,
+    0,
+    0,
+    0
+   ],
+   "investorReturnPct": 6.81
+  },
+  {
+   "id": "I40",
+   "kind": "Topped up after the recovery",
+   "flows": [
+    55000,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    100000,
+    0,
+    0,
+    0
+   ],
+   "investorReturnPct": 6.81
+  }
+ ],
+ "aggregate": {
+  "n": 40,
+  "fundReturnPct": 6.8,
+  "averageInvestorReturnPct": 6.82,
+  "gapPoints": -0.02
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "asOf": "2026-11-30",
+ "top10": [
+  {
+   "name": "Treasury bill, 91 day (fictional issue)",
+   "sector": "Treasury bills",
+   "weight": 7
+  },
+  {
+   "name": "Harbour Finance paper",
+   "sector": "Commercial paper",
+   "weight": 7
+  },
+  {
+   "name": "Eastlake Bank deposit",
+   "sector": "Certificates of deposit",
+   "weight": 6.4
+  },
+  {
+   "name": "Overnight repo",
+   "sector": "Repo",
+   "weight": 6.1
+  },
+  {
+   "name": "Treasury bill, 182 day (fictional issue)",
+   "sector": "Treasury bills",
+   "weight": 5.8
+  },
+  {
+   "name": "Calloway Foods paper",
+   "sector": "Commercial paper",
+   "weight": 5.2
+  },
+  {
+   "name": "Silverbrook Finance deposit",
+   "sector": "Certificates of deposit",
+   "weight": 4.9
+  },
+  {
+   "name": "Lindenfield Insurance paper",
+   "sector": "Commercial paper",
+   "weight": 4.6
+  },
+  {
+   "name": "Overnight repo, second counterparty",
+   "sector": "Repo",
+   "weight": 4.3
+  },
+  {
+   "name": "Northfold Chemicals paper",
+   "sector": "Commercial paper",
+   "weight": 3.9
+  }
+ ],
+ "sectors": [
+  {
+   "sector": "Treasury bills",
+   "weight": 34
+  },
+  {
+   "sector": "Commercial paper",
+   "weight": 29.5
+  },
+  {
+   "sector": "Certificates of deposit",
+   "weight": 21.5
+  },
+  {
+   "sector": "Repo",
+   "weight": 15
+  }
+ ],
+ "facts": {
+  "2025-12": {
+   "maturity": 41,
+   "topIssuer": 7.2,
+   "overnight": 24,
+   "topGrade": 99.2
+  },
+  "2026-01": {
+   "maturity": 44,
+   "topIssuer": 7,
+   "overnight": 22,
+   "topGrade": 99
+  },
+  "2026-02": {
+   "maturity": 38,
+   "topIssuer": 6.8,
+   "overnight": 25,
+   "topGrade": 99.1
+  },
+  "2026-03": {
+   "maturity": 35,
+   "topIssuer": 10.4,
+   "overnight": 31,
+   "topGrade": 97.6
+  },
+  "2026-04": {
+   "maturity": 46,
+   "topIssuer": 8,
+   "overnight": 27,
+   "topGrade": 96.2
+  },
+  "2026-05": {
+   "maturity": 52,
+   "topIssuer": 7.1,
+   "overnight": 23,
+   "topGrade": 98.8
+  },
+  "2026-06": {
+   "maturity": 49,
+   "topIssuer": 6.9,
+   "overnight": 22,
+   "topGrade": 99
+  },
+  "2026-07": {
+   "maturity": 45,
+   "topIssuer": 7.4,
+   "overnight": 24,
+   "topGrade": 99.1
+  },
+  "2026-08": {
+   "maturity": 43,
+   "topIssuer": 7,
+   "overnight": 26,
+   "topGrade": 99.2
+  },
+  "2026-09": {
+   "maturity": 40,
+   "topIssuer": 6.8,
+   "overnight": 25,
+   "topGrade": 98.9
+  },
+  "2026-10": {
+   "maturity": 42,
+   "topIssuer": 7.2,
+   "overnight": 23,
+   "topGrade": 99
+  },
+  "2026-11": {
+   "maturity": 44,
+   "topIssuer": 7,
+   "overnight": 24,
+   "topGrade": 99.1
+  }
+ }
+}

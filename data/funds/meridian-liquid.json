@@ -1,0 +1,55 @@
+{
+ "id": "meridian-liquid",
+ "name": "Meridian Liquid Fund",
+ "house": "Meridian",
+ "houseAge": "New fund house, founded 2025",
+ "category": "Liquid",
+ "launched": "2025-08-01",
+ "monthsSinceLaunch": 16,
+ "benchmark": "Meridian Overnight Index (fictional)",
+ "sizeCrore": 1280,
+ "sizeAsOf": "2026-11-30",
+ "stars": null,
+ "risk": "Low to moderate",
+ "turnoverPct": 0,
+ "fees": {
+  "yearlyFeePct": 0.18,
+  "entryFee": "None",
+  "exitFee": "None after 7 days"
+ },
+ "minInvestment": "Rs 5,000",
+ "processLevel": "full",
+ "people": {
+  "leadManager": "Isha Menon",
+  "coManager": null,
+  "managers": [
+   "Isha Menon"
+  ],
+  "complianceHead": "Farida Khan",
+  "operations": "Operations team",
+  "assistantContact": "Meera Iyer, Investor Information Officer"
+ },
+ "largestFall": {
+  "depthPct": 0,
+  "peakMonthEnd": null,
+  "lowMonthEnd": null,
+  "recoveredMonthEnd": null,
+  "peakIndex": 0,
+  "lowIndex": 0
+ },
+ "whoShouldNotUse": [
+  "Anyone who wants growth over many years. A liquid fund is for money you may need soon.",
+  "Anyone who wants a fixed or promised return. This fund promises only to follow its published rules.",
+  "Anyone who will not read a short monthly receipt."
+ ],
+ "managersOwnMoney": {
+  "shareOfLiquidWealthPct": 6,
+  "note": "The manager holds about 6% of their own liquid wealth in this fund, on top of anything the rules require."
+ },
+ "independentChecker": {
+  "name": "Northgate Assurance LLP (fictional)",
+  "date": "2026-08-20",
+  "latestFinding": "The monthly receipts matched the fund's holding records. One timing note: the March issuer share was reduced on the date the receipt gives."
+ },
+ "stress": null
+}

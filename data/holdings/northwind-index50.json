@@ -1,0 +1,91 @@
+{
+ "asOf": "2026-11-30",
+ "top10": [
+  {
+   "name": "Bramblewick Hotels Ltd",
+   "sector": "Energy and power",
+   "weight": 9.1
+  },
+  {
+   "name": "Underhill Paints Ltd",
+   "sector": "Industrials",
+   "weight": 7.45
+  },
+  {
+   "name": "Kestrel Logistics Ltd",
+   "sector": "Healthcare",
+   "weight": 6.53
+  },
+  {
+   "name": "Brightwater Power Ltd",
+   "sector": "Healthcare",
+   "weight": 5.8
+  },
+  {
+   "name": "Northfold Chemicals Ltd",
+   "sector": "Technology",
+   "weight": 5.14
+  },
+  {
+   "name": "Oakridge Housing Ltd",
+   "sector": "Consumer",
+   "weight": 4.55
+  },
+  {
+   "name": "Fernhill Cement Ltd",
+   "sector": "Consumer",
+   "weight": 4.06
+  },
+  {
+   "name": "Westmarch Airlines Ltd",
+   "sector": "Industrials",
+   "weight": 3.63
+  },
+  {
+   "name": "Cobalt Harbour Shipping Ltd",
+   "sector": "Consumer",
+   "weight": 3.24
+  },
+  {
+   "name": "Harrowgate Telecom Ltd",
+   "sector": "Banking and finance",
+   "weight": 2.89
+  }
+ ],
+ "sectors": [
+  {
+   "sector": "Banking and finance",
+   "weight": 17.78
+  },
+  {
+   "sector": "Technology",
+   "weight": 16.85
+  },
+  {
+   "sector": "Energy and power",
+   "weight": 14.49
+  },
+  {
+   "sector": "Consumer",
+   "weight": 12.68
+  },
+  {
+   "sector": "Healthcare",
+   "weight": 11.31
+  },
+  {
+   "sector": "Industrials",
+   "weight": 10.24
+  },
+  {
+   "sector": "Materials",
+   "weight": 9.5
+  },
+  {
+   "sector": "Telecom and media",
+   "weight": 7.15
+  }
+ ],
+ "stockCount": 50,
+ "facts": {}
+}

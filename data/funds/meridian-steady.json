@@ -1,0 +1,59 @@
+{
+ "id": "meridian-steady",
+ "name": "Meridian Steady Allocator",
+ "house": "Meridian",
+ "houseAge": "New fund house, founded 2025",
+ "category": "Multi asset",
+ "launched": "2025-10-01",
+ "monthsSinceLaunch": 14,
+ "benchmark": "Meridian Blended Index (fictional)",
+ "sizeCrore": 340,
+ "sizeAsOf": "2026-11-30",
+ "stars": null,
+ "risk": "High",
+ "turnoverPct": 108,
+ "fees": {
+  "yearlyFeePct": 0.95,
+  "entryFee": "None",
+  "exitFee": "1% if units are sold within 6 months; none after that"
+ },
+ "minInvestment": "Rs 5,000",
+ "processLevel": "partial",
+ "people": {
+  "leadManager": "Dev Malhotra",
+  "coManager": "Isha Menon",
+  "managers": [
+   "Dev Malhotra",
+   "Isha Menon"
+  ],
+  "complianceHead": "Farida Khan",
+  "operations": "Operations team",
+  "assistantContact": "Meera Iyer, Investor Information Officer"
+ },
+ "largestFall": {
+  "depthPct": 5.96,
+  "peakMonthEnd": "2026-02",
+  "lowMonthEnd": "2026-03",
+  "recoveredMonthEnd": "2026-07",
+  "peakIndex": 5,
+  "lowIndex": 6
+ },
+ "whoShouldNotUse": [
+  "Anyone who needs the money within three years.",
+  "Anyone who could not sit through a fall of 5.96% or more. It has happened before, and a larger fall is possible.",
+  "Anyone who wants a fixed or promised return. Past returns are not a promise.",
+  "Anyone who will not read a short monthly receipt."
+ ],
+ "managersOwnMoney": {
+  "shareOfLiquidWealthPct": 9,
+  "note": "Each of the two managers holds about 9% of their own liquid wealth in this fund, on top of anything the rules require."
+ },
+ "stress": {
+  "equityLow": 35,
+  "equityHigh": 65,
+  "beta": 0.95,
+  "r2TriggerFallPct": 8,
+  "cashTarget": 15,
+  "basis": "In weak markets the rule raises cash toward its target."
+ }
+}

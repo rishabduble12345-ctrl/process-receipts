@@ -1,0 +1,45 @@
+{
+ "id": "northwind-index50",
+ "name": "Northwind Index 50",
+ "house": "Northwind",
+ "houseAge": "Established fund house, founded 2004",
+ "category": "Index",
+ "launched": "2014-11-03",
+ "monthsSinceLaunch": 145,
+ "benchmark": "Northwind Large 100 Index (fictional)",
+ "sizeCrore": 7800,
+ "sizeAsOf": "2026-11-30",
+ "stars": 4,
+ "risk": "Very high",
+ "turnoverPct": 9,
+ "fees": {
+  "yearlyFeePct": 0.12,
+  "entryFee": "None",
+  "exitFee": "None"
+ },
+ "minInvestment": "Rs 500",
+ "processLevel": "none",
+ "people": {
+  "leadManager": "Meena Kulkarni",
+  "coManager": null,
+  "managers": [
+   "Meena Kulkarni"
+  ],
+  "complianceHead": null,
+  "operations": "Operations team",
+  "assistantContact": "Vikram Rao, Investor Services"
+ },
+ "largestFall": {
+  "depthPct": 26.79,
+  "peakMonthEnd": "2019-10",
+  "lowMonthEnd": "2020-04",
+  "recoveredMonthEnd": "2021-10",
+  "peakIndex": 60,
+  "lowIndex": 66
+ },
+ "whoShouldNotUse": [
+  "Anyone who needs the money within three years.",
+  "Anyone who could not sit through a fall of 26.79% or more. It has happened before, and a larger fall is possible.",
+  "Anyone who wants a fixed or promised return. Past returns are not a promise."
+ ]
+}

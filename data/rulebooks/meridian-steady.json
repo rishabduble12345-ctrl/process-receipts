@@ -1,0 +1,134 @@
+{
+ "published": "2026-12-01",
+ "publishDelayDays": 30,
+ "rules": [
+  {
+   "id": "R1",
+   "title": "Equity exposure",
+   "kind": "band",
+   "fact": "equity",
+   "scale": [
+    0,
+    100
+   ],
+   "said": "Equity between {min}% and {max}%.",
+   "did": "Equity was {v}%.",
+   "why": "The fund is meant to own shares most of the time, but never all-in. A floor and a ceiling keep it from drifting into something investors did not sign up for.",
+   "versions": [
+    {
+     "from": "2025-10-01",
+     "sentence": "Equity exposure stays between 35% and 65%.",
+     "range": "35% to 65% of the fund",
+     "params": {
+      "min": 35,
+      "max": 65,
+      "nearMargin": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "R2",
+   "title": "Cash in weak markets",
+   "kind": "cashFloor",
+   "scale": [
+    0,
+    18
+   ],
+   "why": "When most stocks are trending down, holding more cash cushions a fall and gives the fund money to use later. The 200-day average is a plain, public test, so nobody has to take our word for what a weak market is.",
+   "versions": [
+    {
+     "from": "2025-10-01",
+     "sentence": "Cash rises toward 15% when fewer than 40% of tracked stocks are above their 200-day average. It is about 8% between 40% and 60%, and about 4% above 60%.",
+     "range": "Cash rises toward 15% if fewer than 40% of tracked stocks are above their 200-day average",
+     "params": {
+      "tiers": [
+       {
+        "below": 40,
+        "target": 15
+       },
+       {
+        "below": 60,
+        "target": 8
+       },
+       {
+        "target": 4
+       }
+      ],
+      "onGap": 0.5,
+      "nearGap": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "R3",
+   "title": "Single-stock cap",
+   "kind": "cap",
+   "fact": "maxStock",
+   "scale": [
+    0,
+    12
+   ],
+   "said": "No single stock above {max}% of the fund.",
+   "did": "The largest stock was {v}%.",
+   "why": "One company's bad news should not be able to hurt the whole fund. A cap on any single stock limits that harm.",
+   "versions": [
+    {
+     "from": "2025-10-01",
+     "sentence": "No single stock above 6% of the fund.",
+     "range": "6% of the fund at most",
+     "params": {
+      "max": 6,
+      "nearMargin": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "id": "R4",
+   "title": "Yearly turnover",
+   "kind": "band",
+   "fact": "turnover",
+   "scale": [
+    0,
+    250
+   ],
+   "decimals": 0,
+   "said": "Yearly turnover between {min}% and {max}%.",
+   "did": "Yearly turnover pace was {v}%.",
+   "why": "Turnover is how much of the fund is bought and sold in a year. Too low and the fund is not acting on its own rules. Too high and trading costs eat into returns. Here it is measured as the last three months of trading, scaled to a year.",
+   "versions": [
+    {
+     "from": "2025-10-01",
+     "sentence": "Yearly turnover stays between 60% and 160%.",
+     "range": "60% to 160% a year",
+     "params": {
+      "min": 60,
+      "max": 160,
+      "nearMargin": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "R5",
+   "title": "Public review if the fund trails",
+   "kind": "trailing",
+   "why": "A fund that follows its rules can still do worse than others. This rule means that if it trails its category average by a wide margin, the managers must explain their approach in public, on a date set in advance.",
+   "versions": [
+    {
+     "from": "2025-10-01",
+     "sentence": "The fund publicly reviews its approach if it trails its category average by more than 5 points over 12 months.",
+     "range": "Public review if behind by more than 5 points over 12 months",
+     "params": {
+      "gapPoints": 5,
+      "months": 12,
+      "nearMargin": 1.5
+     }
+    }
+   ]
+  }
+ ],
+ "changeLog": []
+}

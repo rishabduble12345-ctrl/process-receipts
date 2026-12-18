@@ -1,0 +1,75 @@
+{
+ "published": "2026-01-15",
+ "publishDelayDays": 30,
+ "annualNote": true,
+ "rules": [
+  {
+   "id": "R1",
+   "title": "Equity exposure",
+   "kind": "band",
+   "fact": "equity",
+   "scale": [
+    0,
+    100
+   ],
+   "said": "Equity between {min}% and {max}%.",
+   "did": "Equity was {v}%.",
+   "why": "The fund is meant to own shares most of the time, but never all-in. A floor and a ceiling keep it from drifting into something investors did not sign up for.",
+   "versions": [
+    {
+     "from": "2025-01-15",
+     "sentence": "Equity exposure stays between 65% and 100%.",
+     "range": "65% to 100% of the fund",
+     "params": {
+      "min": 65,
+      "max": 100,
+      "nearMargin": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "R3",
+   "title": "Single-stock cap",
+   "kind": "cap",
+   "fact": "maxStock",
+   "scale": [
+    0,
+    12
+   ],
+   "said": "No single stock above {max}% of the fund.",
+   "did": "The largest stock was {v}%.",
+   "why": "One company's bad news should not be able to hurt the whole fund. A cap on any single stock limits that harm.",
+   "versions": [
+    {
+     "from": "2025-01-15",
+     "sentence": "No single stock above 9% of the fund.",
+     "range": "9% of the fund at most",
+     "params": {
+      "max": 9,
+      "nearMargin": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "id": "R5",
+   "title": "Public review if the fund trails",
+   "kind": "trailing",
+   "why": "A fund that follows its rules can still do worse than others. This rule means that if it trails its category average by a wide margin, the managers must explain their approach in public, on a date set in advance.",
+   "versions": [
+    {
+     "from": "2025-01-15",
+     "sentence": "The fund publicly reviews its approach if it trails its category average by more than 5 points over 12 months.",
+     "range": "Public review if behind by more than 5 points over 12 months",
+     "params": {
+      "gapPoints": 5,
+      "months": 12,
+      "nearMargin": 1.5
+     }
+    }
+   ]
+  }
+ ],
+ "changeLog": []
+}

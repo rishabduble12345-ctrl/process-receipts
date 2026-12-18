@@ -1,0 +1,91 @@
+{
+ "asOf": "2026-11-30",
+ "top10": [
+  {
+   "name": "Brightwater Power Ltd",
+   "sector": "Technology",
+   "weight": 6.4
+  },
+  {
+   "name": "Juniper Software Ltd",
+   "sector": "Energy and power",
+   "weight": 5.71
+  },
+  {
+   "name": "Dunmere Pharma Ltd",
+   "sector": "Industrials",
+   "weight": 5.01
+  },
+  {
+   "name": "Pinecrest Hospitals Ltd",
+   "sector": "Energy and power",
+   "weight": 4.14
+  },
+  {
+   "name": "Driftwood Media Ltd",
+   "sector": "Banking and finance",
+   "weight": 3.58
+  },
+  {
+   "name": "Thornbury Consumer Ltd",
+   "sector": "Banking and finance",
+   "weight": 3.01
+  },
+  {
+   "name": "Oakridge Housing Ltd",
+   "sector": "Healthcare",
+   "weight": 2.46
+  },
+  {
+   "name": "Westmarch Airlines Ltd",
+   "sector": "Industrials",
+   "weight": 2.09
+  },
+  {
+   "name": "Marlowe Energy Ltd",
+   "sector": "Healthcare",
+   "weight": 1.79
+  },
+  {
+   "name": "Zephyr Renewables Ltd",
+   "sector": "Technology",
+   "weight": 1.61
+  }
+ ],
+ "sectors": [
+  {
+   "sector": "Banking and finance",
+   "weight": 16.8
+  },
+  {
+   "sector": "Technology",
+   "weight": 16.25
+  },
+  {
+   "sector": "Energy and power",
+   "weight": 14.85
+  },
+  {
+   "sector": "Consumer",
+   "weight": 12.04
+  },
+  {
+   "sector": "Healthcare",
+   "weight": 12.91
+  },
+  {
+   "sector": "Industrials",
+   "weight": 9.9
+  },
+  {
+   "sector": "Materials",
+   "weight": 8.73
+  },
+  {
+   "sector": "Telecom and media",
+   "weight": 8.52
+  }
+ ],
+ "stockCount": 35,
+ "facts": {}
+}

@@ -1,0 +1,45 @@
+{
+ "id": "cedar-growth",
+ "name": "Cedar Growth Opportunities",
+ "house": "Cedar",
+ "houseAge": "Mid-age fund house, founded 2014",
+ "category": "Flexi cap",
+ "launched": "2019-11-01",
+ "monthsSinceLaunch": 85,
+ "benchmark": "Cedar Broad Index (fictional)",
+ "sizeCrore": 2700,
+ "sizeAsOf": "2026-11-30",
+ "stars": 3,
+ "risk": "Very high",
+ "turnoverPct": 82,
+ "fees": {
+  "yearlyFeePct": 0.94,
+  "entryFee": "None",
+  "exitFee": "1% if sold within 12 months"
+ },
+ "minInvestment": "Rs 1,000",
+ "processLevel": "partial-note",
+ "people": {
+  "leadManager": "Tara Nair",
+  "coManager": null,
+  "managers": [
+   "Tara Nair"
+  ],
+  "complianceHead": "Arjun Pillai",
+  "operations": "Operations team",
+  "assistantContact": "Naina Joshi, Investor Services"
+ },
+ "largestFall": {
+  "depthPct": 29.09,
+  "peakMonthEnd": null,
+  "lowMonthEnd": "2020-04",
+  "recoveredMonthEnd": "2021-10",
+  "peakIndex": 0,
+  "lowIndex": 6
+ },
+ "whoShouldNotUse": [
+  "Anyone who needs the money within three years.",
+  "Anyone who could not sit through a fall of 29.09% or more. It has happened before, and a larger fall is possible.",
+  "Anyone who wants a fixed or promised return. Past returns are not a promise."
+ ]
+}

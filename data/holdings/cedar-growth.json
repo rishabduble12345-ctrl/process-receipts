@@ -1,0 +1,91 @@
+{
+ "asOf": "2026-11-30",
+ "top10": [
+  {
+   "name": "Cobalt Harbour Shipping Ltd",
+   "sector": "Consumer",
+   "weight": 6.4
+  },
+  {
+   "name": "Yarrow Electronics Ltd",
+   "sector": "Banking and finance",
+   "weight": 5.39
+  },
+  {
+   "name": "Northfold Chemicals Ltd",
+   "sector": "Telecom and media",
+   "weight": 4.54
+  },
+  {
+   "name": "Westmarch Airlines Ltd",
+   "sector": "Technology",
+   "weight": 3.78
+  },
+  {
+   "name": "Driftwood Media Ltd",
+   "sector": "Banking and finance",
+   "weight": 3.33
+  },
+  {
+   "name": "Lindenfield Insurance Ltd",
+   "sector": "Banking and finance",
+   "weight": 2.73
+  },
+  {
+   "name": "Granite Peak Motors Ltd",
+   "sector": "Healthcare",
+   "weight": 2.23
+  },
+  {
+   "name": "Valemont Utilities Ltd",
+   "sector": "Healthcare",
+   "weight": 1.91
+  },
+  {
+   "name": "Marlowe Energy Ltd",
+   "sector": "Healthcare",
+   "weight": 1.66
+  },
+  {
+   "name": "Dunmere Pharma Ltd",
+   "sector": "Healthcare",
+   "weight": 1.42
+  }
+ ],
+ "sectors": [
+  {
+   "sector": "Banking and finance",
+   "weight": 17.41
+  },
+  {
+   "sector": "Technology",
+   "weight": 16.48
+  },
+  {
+   "sector": "Energy and power",
+   "weight": 14.96
+  },
+  {
+   "sector": "Consumer",
+   "weight": 12.26
+  },
+  {
+   "sector": "Healthcare",
+   "weight": 11.71
+  },
+  {
+   "sector": "Industrials",
+   "weight": 9.61
+  },
+  {
+   "sector": "Materials",
+   "weight": 10.56
+  },
+  {
+   "sector": "Telecom and media",
+   "weight": 7.01
+  }
+ ],
+ "stockCount": 35,
+ "facts": {}
+}

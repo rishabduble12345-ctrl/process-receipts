@@ -1,0 +1,140 @@
+{
+ "receipts": [
+  {
+   "month": "2026-08",
+   "issued": "2026-09-06",
+   "facts": {
+    "breadth": 57,
+    "equity": 48,
+    "cash": 6,
+    "maxStock": 5.9,
+    "turnover": 70
+   },
+   "fundReturnPct": -0.62,
+   "benchmarkReturnPct": -0.67,
+   "categoryReturnPct": -0.72,
+   "rules": [
+    {
+     "id": "R1",
+     "title": "Equity exposure",
+     "said": "Equity between 30% and 70%.",
+     "did": "Equity was 48.0%.",
+     "gap": 0,
+     "gapText": "No gap",
+     "status": "on",
+     "reason": null
+    },
+    {
+     "id": "R2",
+     "title": "Cash in weak markets",
+     "said": "57% of tracked stocks were above their 200-day average. That is not below 40%, so cash only needed to be about 6%.",
+     "did": "Cash was 6.0%.",
+     "gap": 0,
+     "gapText": "No gap",
+     "status": "on",
+     "reason": null
+    },
+    {
+     "id": "R3",
+     "title": "Single-stock cap",
+     "said": "No single stock above 7% of the fund.",
+     "did": "The largest stock was 5.9%.",
+     "gap": 0,
+     "gapText": "No gap",
+     "status": "on",
+     "reason": null
+    },
+    {
+     "id": "R4",
+     "title": "Yearly turnover",
+     "said": "Yearly turnover between 40% and 120%.",
+     "did": "Yearly turnover pace was 70%.",
+     "gap": 0,
+     "gapText": "No gap",
+     "status": "on",
+     "reason": null
+    },
+    {
+     "id": "R5",
+     "title": "Public review if the fund trails",
+     "said": "Review the approach in public if the fund trails its category average by more than 5 points over 12 months.",
+     "did": "Over the last 12 months the fund was 3.5 points ahead of its category average.",
+     "gap": 0,
+     "gapText": "No gap",
+     "status": "on",
+     "reason": null
+    }
+   ]
+  },
+  {
+   "month": "2026-09",
+   "issued": "2026-10-06",
+   "facts": {
+    "breadth": 59,
+    "equity": 50,
+    "cash": 5.4,
+    "maxStock": 6,
+    "turnover": 66
+   },
+   "fundReturnPct": 0.41,
+   "benchmarkReturnPct": 1.41,
+   "categoryReturnPct": 1.36,
+   "rules": [
+    {
+     "id": "R1",
+     "title": "Equity exposure",
+     "said": "Equity between 30% and 70%.",
+     "did": "Equity was 50.0%.",
+     "gap": 0,
+     "gapText": "No gap",
+     "status": "on",
+     "reason": null
+    },
+    {
+     "id": "R2",
+     "title": "Cash in weak markets",
+     "said": "59% of tracked stocks were above their 200-day average. That is not below 40%, so cash only needed to be about 6%.",
+     "did": "Cash was 5.4%.",
+     "gap": 0.6,
+     "gapText": "0.6 points below the 6% asked for",
+     "status": "near",
+     "reason": null
+    },
+    {
+     "id": "R3",
+     "title": "Single-stock cap",
+     "said": "No single stock above 7% of the fund.",
+     "did": "The largest stock was 6.0%.",
+     "gap": 0,
+     "gapText": "No gap",
+     "status": "on",
+     "reason": null
+    },
+    {
+     "id": "R4",
+     "title": "Yearly turnover",
+     "said": "Yearly turnover between 40% and 120%.",
+     "did": "Yearly turnover pace was 66%.",
+     "gap": 0,
+     "gapText": "No gap",
+     "status": "on",
+     "reason": null
+    },
+    {
+     "id": "R5",
+     "title": "Public review if the fund trails",
+     "said": "Review the approach in public if the fund trails its category average by more than 5 points over 12 months.",
+     "did": "Over the last 12 months the fund was 1.7 points ahead of its category average.",
+     "gap": 0,
+     "gapText": "No gap",
+     "status": "on",
+     "reason": null
+    }
+   ]
+  }
+ ],
+ "pending": [
+  "2026-10",
+  "2026-11"
+ ]
+}
