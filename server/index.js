@@ -96,5 +96,8 @@ app.use((req, res) => res.status(404).type('html').send(pages.notFound()));
 module.exports = app;
 if (require.main === module) {
   const port = process.env.PORT || 3000;
+  // Free hosting spins a service down after ~15 idle minutes. While it is awake, a request to its own public
+  // address every 10 minutes counts as traffic and keeps it awake. Only runs on Render (RENDER_EXTERNAL_URL).
+  if (process.env.RENDER_EXTERNAL_URL && process.env.KEEP_AWAKE !== 'false') setInterval(() => { fetch(process.env.RENDER_EXTERNAL_URL + '/healthz').catch(() => {}); }, 10 * 60 * 1000).unref();
   app.listen(port, '0.0.0.0', () => { const s = assistant.status(); console.log(`Process Receipts listening on :${port}. Assistant: ${s.enabled ? (s.aiMode ? 'AI mode (' + s.model + ')' : 'Demo mode') : 'switched off'}`); });
 }
