@@ -51,7 +51,7 @@
   }
   function receiptDoc(D, month, opts = {}) {
     const r = D.receipts.find((x) => x.month === month) || latest(D), v = vizFor(D, r), P_ = D.fund.people;
-    return `<article class="rdoc" aria-label="Receipt for ${monthLabel(r.month)}"><header class="rdoc-h"><div><p class="eyebrow-s">Process receipt</p><h3>${monthLabel(r.month)}</h3><p class="muted">${esc(D.fund.name)} · Issued ${r.issued}</p></div>
+    return `<article class="rdoc" aria-label="Receipt for ${monthLabel(r.month)}"><header class="rdoc-h"><div><p class="eyebrow-s">Process receipt</p><p class="rdoc-t">${monthLabel(r.month)}</p><p class="muted">${esc(D.fund.name)} · Issued ${r.issued}</p></div>
       <div class="rdoc-ret"><span class="muted small">Fund this month</span><b class="tnum">${sgn(r.fundReturnPct)}</b><span class="muted small tnum">Benchmark ${sgn(r.benchmarkReturnPct)}</span></div></header>
       <div class="rrows">${r.rules.map((x) => receiptRow(x, v[x.id], { pulse: opts.pulse, compact: opts.compact })).join('')}</div>
       <footer class="rdoc-f"><p><b>Prepared by Operations.</b> Signed by the fund manager, ${esc(P_.leadManager)}, and the compliance head, ${esc(P_.complianceHead)}.</p><p class="muted small">Past figures. Not a promise of future returns.</p></footer></article>`;
